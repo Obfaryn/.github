@@ -1,0 +1,14 @@
+blank_issues_enabled: true
+
+contact_links:
+  - name: Documentation and Usage
+    url: https://github.com/Obfaryn/Obfaryn
+    about: Read the project documentation before requesting support.
+
+  - name: Security Vulnerability Reporting
+    url: https://github.com/Obfaryn/.github/blob/main/SECURITY.md
+    about: Report security vulnerabilities privately.
+
+  - name: General Support
+    url: https://github.com/Obfaryn/.github/blob/main/SUPPORT.md
+    about: Find information about support and contact options.
